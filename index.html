@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/stye.css" />
+  </head>
+  <body>
+    <header class="mb-5">
+      <div class="container text-center">
+        <section>
+          <h1 class="page-title py-5 m-0">Meet our Team</h1>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+            Accusantium, illo ipsa eligendi, maiores dicta provident libero
+            possimus perspiciatis minus velit iusto animi minima maxime, atque
+            optio vero officia nemo aliquam?
+          </p>
+        </section>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="row g-5 text-white" id="card-container"></div>
+
+      <div class="container w-50 my-5 text-center" id="form-container">
+        <h3 class="page-title">Enter a new member!</h3>
+
+        <form action="" id="addMemberForm">
+          <div class="mb-3">
+            <label for="memberName" class="form-label"
+              >Name</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="memberName"
+              placeholder="Es. Marco"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="memberSurname" class="form-label"
+              >Surname</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="memberSurname"
+              placeholder="Es. Bianchi"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="memberRole" class="form-label"
+              >Role</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="memberRole"
+              placeholder="Es. Developer"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="memberEmail" class="form-label"
+              >Email</label
+            >
+            <input
+              type="email"
+              class="form-control"
+              id="memberEmail"
+              placeholder="Es. name@team.com"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="memberImage" class="form-label"
+              >Profile image (PATH)</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="memberImage"
+              placeholder="Es. img/imageName.png"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn btn-dark">Add member</button>
+        </form>
+      </div>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
