@@ -116,5 +116,6 @@ form.addEventListener("submit", e=>{
   const fullName = formName.value;
 
   CreateCard(fullName.trim(), formRole.value.trim(), formEmail.value.trim(), formImg.value.trim());
+  form.reset();
 
 })
